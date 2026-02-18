@@ -11,10 +11,10 @@ export class Task {
   @Prop()
   description: string;
 
-  @Prop({ default: 'low' })
+  @Prop({ enum: ['low', 'medium', 'high'], default: 'low' })
   priority: string;
 
-  @Prop({ default: 'todo' })
+  @Prop({ enum: ['todo', 'inprogress', 'done'], default: 'todo' })
   status: string;
 
   @Prop({ default: false })

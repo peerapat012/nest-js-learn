@@ -4,4 +4,5 @@ export class UpdateTaskDto {
   readonly status?: string;
   readonly priority?: string;
   readonly isCompleted?: boolean;
+  readonly isDeleted?: boolean;
 }
